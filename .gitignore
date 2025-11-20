@@ -1,0 +1,5 @@
+/target
+
+# Configuration files with sensitive data
+config.yaml
+nul

@@ -1,0 +1,15 @@
+database:
+  host: 127.0.0.1
+  port: 3306
+  database: xxxx
+  user: xxxxx
+  password_encrypted: x.x.x
+  ssl: false
+api:
+  endpoint: https://x.moph.go.th/x/x
+  api_key_encrypted: x.x.x
+  secret_key_encrypted: x.x.x
+  hospcode: "00000"
+  his_provider: hosxpv3
+  hospcode_9_digits: XXXXXXXXX
+version: 1
